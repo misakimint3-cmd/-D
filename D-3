@@ -1,0 +1,29 @@
+# D-3
+import math
+
+class Square:
+    def __init__(self, side):
+        self.side = side
+
+    def area(self):
+        
+        result = self.side**2
+        
+        if result.is_integer():
+            return int(result)
+    
+        return f"{result:.2f}"
+
+    def diagonal(self):
+        # 対角線 = sqrt(side^2 + side^2)
+        result = math.hypot(self.side, self.side)
+        return f"{result:.2f}"
+
+# 計算
+square1 = Square(side=1.5)
+print(square1.area())
+print(square1.diagonal())
+
+square2 = Square(side=15)
+print(square2.area())
+print(square2.diagonal())

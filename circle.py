@@ -1,31 +1,4 @@
-#D-1
 
-import math
-
-class Circle:
-    def __init__(self, radius):
-        self.radius = radius
-
-    def area(self):
-        area_value = math.pi * self.radius * self.radius
-        return round(area_value, 2)
-
-    def perimeter(self):
-        perimeter_value = 2 * math.pi * self.radius
-        return round(perimeter_value, 2)
-
-class Rectangle:
-    def __init__(self, height, width):
-        self.height = height
-        self.width = width
-
-    def area(self):
-        area_value = self.height * self.width
-        return round(area_value, 2)
-
-    def diagonal(self):
-        diagonal_value = math.sqrt(self.height ** 2 + self.width ** 2)
-        return round(diagonal_value, 2)
 
 #D-2
 
